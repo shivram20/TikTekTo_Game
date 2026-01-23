@@ -1,67 +1,120 @@
-*{
-	padding:0;
-	margin:0;
-	background-color:skyblue;
-	}
+/* Reset default styles */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* Page background */
+body {
+	min-height: 100vh;
+	background: linear-gradient(135deg, #acf9fe, #ebeaea);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/* Title */
+h1 {
+	font-size: 2.8rem;
+	letter-spacing: 2px;
+	margin-bottom: 10px;
+}
+/* Game container */
+#box {
+	background: rgba(160, 233, 226,);
+	padding: 25px;
+	border-radius: 20px;
 	
-	#box{
-	margin-top:20px;
-	height:65vh;
-	}
-	#game{
-	height:60vmin;
-	width:60vmin;
-	background-color:ckayblue;
-	display:flex;
-	flex-wrap:wrap;
-	justify-content:center;
-	align-items:center;
-	gap:10px;
-	}
-	.btn{
-	height:18vmin;
-	width:18vmin;
-	border:none;
-	border-radius:10px;
-	background-color:white;
-	font-size:6vh;
-	font-weight:900;
-	box-shadow:10px 10px 60px rgba(0,0,0,0.2);
-	}
-	.rsbtn{
-	margin-top:6rem;
-	width:70%;
-	}
-	.rb{
-	width:49%;
-	padding:1rem;
-	border:none;
-	background-color:red;
-	border-radius:10px;
-	font-size:1.5rem;
-	}
-	.rb:hover{
-	box-shadow:0 0 50px red;
-	}
-	.sb{
-	width:49%;
-	padding:1rem;
-	border:none;
-	background-color:#00ff00;
-	border-radius:10px;
-	font-size:1.5rem;
-	}
-	.sb:hover{
-	box-shadow:0 0 50px green;
-	}
-	.anuns{
-	font-size:3vh;
-	}
-	.msg{
-	color:white;
-	font-size:3vh;
-	}
-	.msg2{
-	color:white;
-	font-size:vh;
-	}
+}
+
+/* Game grid */
+#game {
+	display: grid;
+	grid-template-columns: repeat(3, 100px);
+	grid-template-rows: repeat(3, 100px);
+	gap: 12px;
+}
+
+/* Game buttons */
+.btn {
+	width: 100px;
+	height: 100px;
+	font-size: 3rem;
+	font-weight: bold;
+	border: none;
+	border-radius: 15px;
+	cursor: pointer;
+	background: #ffffff;
+	color: #c33764;
+		transition: transform 0.2s, background 0.3s, box-shadow 0.2s;
+}
+
+/* Hover effect */
+.btn:hover {
+	background: #f4f4f4;
+	transform: scale(1.05);
+	
+}
+
+/* Disable button look */
+.btn:disabled {
+	cursor: not-allowed;
+	background: #e0e0e0;
+	
+}
+
+/* Announcement text */
+.anuns {
+	margin-top: 20px;
+	font-size: 1.2rem;
+	letter-spacing: 1px;
+}
+
+/* Winner message */
+.msg2 {
+	font-weight: bold;
+	
+	margin-left: 5px;
+}
+
+/* Reset & New game buttons container */
+.rsbtn {
+	margin-top: 25px;
+}
+
+/* Reset / New Game buttons */
+.rb,
+.sb {
+	padding: 10px 22px;
+	margin: 0 8px;
+	border: none;
+	border-radius: 25px;
+	font-size: 1rem;
+	cursor: pointer;
+	font-weight: 600;
+	transition: all 0.3s ease;
+}
+
+/* Reset button */
+.rb {
+	background: #ff4b5c;
+	color: #fff;
+}
+
+.rb:hover {
+	background: #e63946;
+	transform: translateY(-2px);
+}
+
+/* New Game button */
+.sb {
+	background: #06d6a0;
+	color: #fff;
+}
+
+.sb:hover {
+	background: #05c08f;
+	transform: translateY(-2px);
+}
